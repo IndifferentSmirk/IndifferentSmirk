@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="172" viewBox="0 0 900 172" role="img" aria-label="Sandro.Z vertical computing stack">
+  <style>
+    text {
+      font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace;
+    }
+    .caption { font-size: 11px; fill: #8b949e; letter-spacing: 1.4px; font-weight: 600; }
+    .code { font-size: 11px; font-weight: 700; letter-spacing: 0.6px; }
+    .head { font-size: 13.5px; font-weight: 700; fill: #e6edf3; }
+    .item { font-size: 11.5px; fill: #8b949e; }
+    .bullet { fill: #484f58; }
+  </style>
+  <text x="4" y="16" class="caption">ARCHITECTURE STACK  //  FROM GATES TO USERSPACE</text>
+  <g>
+    <rect x="1" y="28" width="213" height="136" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+    <rect x="16" y="42" width="38" height="3" rx="1.5" fill="#ffa657"/>
+    <text x="16" y="61" class="code" fill="#ffa657">00 // SILICON</text>
+    <text x="16" y="79" class="head">Hardware &amp; RTL</text>
+    <text x="16" y="98" class="item"><tspan class="bullet">› </tspan>Verilog · Digital Logic</text>
+    <text x="16" y="119" class="item"><tspan class="bullet">› </tspan>RISC-V · CPU Pipelines</text>
+    <text x="16" y="140" class="item"><tspan class="bullet">› </tspan>RTL Simulation</text>
+  </g>  <g>
+    <rect x="230" y="28" width="213" height="136" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+    <rect x="245" y="42" width="38" height="3" rx="1.5" fill="#3fb950"/>
+    <text x="245" y="61" class="code" fill="#3fb950">01 // KERNEL</text>
+    <text x="245" y="79" class="head">Bare-Metal &amp; OS</text>
+    <text x="245" y="98" class="item"><tspan class="bullet">› </tspan>C · Assembly · Linker</text>
+    <text x="245" y="119" class="item"><tspan class="bullet">› </tspan>RTOS · Context Switch</text>
+    <text x="245" y="140" class="item"><tspan class="bullet">› </tspan>Memory &amp; Interrupts</text>
+  </g>  <g>
+    <rect x="459" y="28" width="213" height="136" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+    <rect x="474" y="42" width="38" height="3" rx="1.5" fill="#58a6ff"/>
+    <text x="474" y="61" class="code" fill="#58a6ff">02 // SYSTEMS</text>
+    <text x="474" y="79" class="head">Native &amp; Runtime</text>
+    <text x="474" y="98" class="item"><tspan class="bullet">› </tspan>C++ · POSIX · Linux</text>
+    <text x="474" y="119" class="item"><tspan class="bullet">› </tspan>Makefiles · Toolchains</text>
+    <text x="474" y="140" class="item"><tspan class="bullet">› </tspan>Performance Profiling</text>
+  </g>  <g>
+    <rect x="688" y="28" width="213" height="136" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+    <rect x="703" y="42" width="38" height="3" rx="1.5" fill="#bc8cff"/>
+    <text x="703" y="61" class="code" fill="#bc8cff">03 // CRAFT</text>
+    <text x="703" y="79" class="head">Scripts &amp; Tooling</text>
+    <text x="703" y="98" class="item"><tspan class="bullet">› </tspan>Python · TypeScript</text>
+    <text x="703" y="119" class="item"><tspan class="bullet">› </tspan>Shell · CLI Automation</text>
+    <text x="703" y="140" class="item"><tspan class="bullet">› </tspan>Digital Gardens</text>
+  </g>
+</svg>
