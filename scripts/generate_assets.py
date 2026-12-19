@@ -213,7 +213,7 @@ def build_terminal_svg(mode: str) -> str:
 
 def main() -> None:
     for mode in ("dark", "light"):
-        (ASSETS / f"terminal-{mode}.svg").write_text(build_terminal_svg(mode), encoding="utf-8")
+        (ASSETS / f"profile-{mode}.svg").write_text(build_terminal_svg(mode), encoding="utf-8")
     print("Generated compact dual-theme SVGs in", ASSETS)
 
 
